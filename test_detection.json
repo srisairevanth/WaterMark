@@ -1,0 +1,106 @@
+{
+  "status": "success",
+  "video_file": "From_Idea_to_Impact.mp4",
+  "video_info": {
+    "total_frames": 10082,
+    "width": 1280,
+    "height": 720,
+    "fps": 24.0
+  },
+  "detection_method": "EasyOCR (GPU-accelerated)",
+  "frames_scanned": 5,
+  "detections": [
+    {
+      "frame": 0,
+      "timestamp_seconds": 0.0,
+      "texts_found": [
+        {
+          "text": "Breaking down the process",
+          "confidence": 0.9975226752245521
+        },
+        {
+          "text": "in to climb",
+          "confidence": 0.9917314494224807
+        },
+        {
+          "text": "Building",
+          "confidence": 0.6527573662768025
+        },
+        {
+          "text": "a solution",
+          "confidence": 0.7362189768573207
+        },
+        {
+          "text": "people actually want",
+          "confidence": 0.9703496814697736
+        }
+      ]
+    },
+    {
+      "frame": 2016,
+      "timestamp_seconds": 84.0,
+      "texts_found": [
+        {
+          "text": "NotebookLM",
+          "confidence": 0.9996712105445312
+        }
+      ]
+    },
+    {
+      "frame": 4032,
+      "timestamp_seconds": 168.0,
+      "texts_found": [
+        {
+          "text": "Solving",
+          "confidence": 0.7615994629141889
+        },
+        {
+          "text": "NotebookLM",
+          "confidence": 0.9992875245448497
+        }
+      ]
+    },
+    {
+      "frame": 6049,
+      "timestamp_seconds": 252.04166666666666,
+      "texts_found": [
+        {
+          "text": "root cause",
+          "confidence": 0.9981139804520994
+        },
+        {
+          "text": "NotebookLM",
+          "confidence": 0.9008229190278374
+        }
+      ]
+    },
+    {
+      "frame": 8065,
+      "timestamp_seconds": 336.0416666666667,
+      "texts_found": [
+        {
+          "text": "EMPATHIZE",
+          "confidence": 0.9807801116513716
+        },
+        {
+          "text": "PROTOTYPE",
+          "confidence": 0.9998471678512307
+        },
+        {
+          "text": "TEST",
+          "confidence": 0.9995855689048767
+        },
+        {
+          "text": "NotebookLM",
+          "confidence": 0.999738851073516
+        },
+        {
+          "text": "they",
+          "confidence": 0.9999268651008606
+        }
+      ]
+    }
+  ],
+  "most_common_watermark": "NotebookLM",
+  "total_texts_found": 15
+}

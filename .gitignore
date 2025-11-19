@@ -1,0 +1,59 @@
+# Video files
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.flv
+*.wmv
+*.webm
+
+# Python environment
+.venv/
+venv/
+ENV/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+
+# OS
+.DS_Store
+Thumbs.db
+.env
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.bak
+.cache/
+
+# Large data files
+*.h5
+*.pkl
+*.pth
+
+# Results/Output folders (keep only code, exclude large generated files)
+results/*.json
+results/*.txt
+results/*.mp4
+videos/output/*.mp4
+
+# Keep only documentation and code
+!*.py
+!*.md
+!*.txt
+!requirements.txt
+!
